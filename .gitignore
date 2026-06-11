@@ -1,0 +1,47 @@
+# Environment
+.env
+.env.local
+venv/
+env/
+*.pyc
+__pycache__/
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Data
+data/
+*.db
+*.sqlite
+
+# Config
+config/config.yaml
+
+# Tokens
+.tokens/
+*.key
+
+# Node
+node_modules/
+package-lock.json
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# OS
+Thumbs.db

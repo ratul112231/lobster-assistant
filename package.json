@@ -1,0 +1,24 @@
+{
+  "name": "lobster-assistant",
+  "version": "1.0.0",
+  "description": "Private, local AI assistant with multi-platform chat integration",
+  "scripts": {
+    "install": "bash install.sh",
+    "start": "python -m src.main",
+    "setup": "python setup.py"
+  },
+  "keywords": [
+    "ai",
+    "assistant",
+    "lobster",
+    "local",
+    "private",
+    "whatsapp",
+    "discord",
+    "telegram",
+    "slack",
+    "voice"
+  ],
+  "author": "ratul112231",
+  "license": "MIT"
+}
